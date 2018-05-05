@@ -1,6 +1,6 @@
 Welcome to the AutoMacroBuilder wiki!
 
-AutoMacroBuilder is an extension of burpsuite. This Extension records the http request sequence of the web application in the macro, tracks the anti-CSRF token, and test it by burpSuite tools(Repeater/Intruder/Scanner)
+AutoMacroBuilder is an extension of burpsuite. This Extension records the http request sequence of the web application in the macro, tracks the anti-CSRF token, and it can be test  with burpSuite tools(Repeater/Intruder/Scanner)
 
 Click here below:　<BR>
 　　<A href="https://github.com/gdgd009xcd/AutoMacroBuilder/wiki/1.0-OverView">English</A><BR>
