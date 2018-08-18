@@ -3,6 +3,11 @@
 
 [1.2.Basic Usage](https://github.com/gdgd009xcd/AutoMacroBuilder/wiki/1.2.-Basic-Usage)
 
+[1.3.Custom Function](https://github.com/gdgd009xcd/AutoMacroBuilder/wiki/1.3.Custom-Function#13custom-function)
+
+[1.3.1.Parameter extract with regex](https://github.com/gdgd009xcd/AutoMacroBuilder/wiki/1.3.Custom-Function#131-parameter-extract-with-regex)
+
+
 ### Japanse manuals
 [2.1.セットアップ](https://github.com/gdgd009xcd/AutoMacroBuilder/wiki/2.1.%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97)
 
