@@ -7,8 +7,9 @@
 
 [1.3.1.Parameter extract with regex](https://github.com/gdgd009xcd/AutoMacroBuilder/wiki/1.3.Custom-Function#131-parameter-extract-with-regex)
 
-[1.3.2 Incremental numeric parameter setting](https://github.com/gdgd009xcd/AutoMacroBuilder/wiki/1.3.Custom-Function#132-incremental-numeric-parameter-setting)
+[1.3.2.Incremental numeric parameter setting](https://github.com/gdgd009xcd/AutoMacroBuilder/wiki/1.3.Custom-Function#132-incremental-numeric-parameter-setting)
 
+[1.3.3.CSV column parameter setting](https://github.com/gdgd009xcd/AutoMacroBuilder/wiki/1.3.Custom-Function#133-csv-column-parameter-setting)
 
 ### Japanse manuals
 [2.1.セットアップ](https://github.com/gdgd009xcd/AutoMacroBuilder/wiki/2.1.%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97)
