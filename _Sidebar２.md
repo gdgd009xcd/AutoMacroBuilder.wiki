@@ -32,6 +32,6 @@
 
 [2.4.baseline/replaceモード](https://github.com/gdgd009xcd/AutoMacroBuilder/wiki/2.4.baseline-replace%E3%83%A2%E3%83%BC%E3%83%89)
 
-[2.5 Conditional Parameter](https://github.com/gdgd009xcd/AutoMacroBuilderForZAP/wiki/1.5.-Conditional-Parameter(ValidCondRegex))
+[2.5 Conditional Parameter指定した条件でパラメータ変更(ValidCondRegex)](https://github.com/gdgd009xcd/AutoMacroBuilderForZAP/wiki/2.5.-Conditional-Parameter%EF%BC%9A%E6%8C%87%E5%AE%9A%E3%81%97%E3%81%9F%E6%9D%A1%E4%BB%B6%E3%81%A7%E3%83%91%E3%83%A9%E3%83%A1%E3%83%BC%E3%82%BF%E5%A4%89%E6%9B%B4(ValidCondRegex))
 
 [2.7. 複数リクエストシーケンス同時スキャン機能](https://github.com/gdgd009xcd/AutoMacroBuilder/wiki/2.7.-%E8%A4%87%E6%95%B0%E3%83%AA%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88%E3%82%B7%E3%83%BC%E3%82%B1%E3%83%B3%E3%82%B9%E5%90%8C%E6%99%82%E3%82%B9%E3%82%AD%E3%83%A3%E3%83%B3%E6%A9%9F%E8%83%BD)
