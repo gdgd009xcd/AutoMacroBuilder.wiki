@@ -13,6 +13,10 @@
 
 [1.4.baseline/replace mode](https://github.com/gdgd009xcd/AutoMacroBuilder/wiki/1.4.baseline-replace-mode)
 
+
+
+[1.7. Simultaneous multiple sequence scanning](https://github.com/gdgd009xcd/AutoMacroBuilder/wiki/1.7.-Simultaneous-multiple-sequence-scanning)
+
 ### Japanse manuals
 [2.1.セットアップ](https://github.com/gdgd009xcd/AutoMacroBuilder/wiki/2.1.%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97)
 
@@ -27,3 +31,5 @@
 [2.3.3. CSVカラム値パラメータ設定](https://github.com/gdgd009xcd/AutoMacroBuilder/wiki/2.3.%E3%82%AB%E3%82%B9%E3%82%BF%E3%83%A0%E6%A9%9F%E8%83%BD#233-csv%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%AE%E3%83%AC%E3%82%B3%E3%83%BC%E3%83%89%E3%82%92%E6%98%87%E9%A0%86%E3%81%AB%E8%AA%AD%E3%81%BF%E5%8F%96%E3%82%8A%E3%82%AB%E3%83%A9%E3%83%A0%E5%80%A4%E3%82%92%E3%83%91%E3%83%A9%E3%83%A1%E3%83%BC%E3%82%BF%E3%81%AB%E8%A8%AD%E5%AE%9A)
 
 [2.4.baseline/replaceモード](https://github.com/gdgd009xcd/AutoMacroBuilder/wiki/2.4.baseline-replace%E3%83%A2%E3%83%BC%E3%83%89)
+
+[2.7. 複数リクエストシーケンス同時スキャン機能](https://github.com/gdgd009xcd/AutoMacroBuilder/wiki/2.7.-%E8%A4%87%E6%95%B0%E3%83%AA%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88%E3%82%B7%E3%83%BC%E3%82%B1%E3%83%B3%E3%82%B9%E5%90%8C%E6%99%82%E3%82%B9%E3%82%AD%E3%83%A3%E3%83%B3%E6%A9%9F%E8%83%BD)
