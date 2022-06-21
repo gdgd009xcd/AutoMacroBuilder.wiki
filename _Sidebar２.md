@@ -13,7 +13,7 @@
 
 [1.4.baseline/replace mode](https://github.com/gdgd009xcd/AutoMacroBuilder/wiki/1.4.baseline-replace-mode)
 
-[1.5 Conditional Parameter](https://github.com/gdgd009xcd/AutoMacroBuilderForZAP/wiki/1.5.-Conditional-Parameter(ValidCondRegex))
+[1.5 Conditional Parameter](https://github.com/gdgd009xcd/AutoMacroBuilder/wiki/1.5.-Conditional-Parameter(ValidCondRegex))
 
 [1.7. Simultaneous multiple sequence scanning](https://github.com/gdgd009xcd/AutoMacroBuilder/wiki/1.7.-Simultaneous-multiple-sequence-scanning)
 
